@@ -14,7 +14,7 @@ SEEDS (meaning s0,s1,s2,s3)
 Seed is the default starting value of registers r0, r1, r2, r3. LFSR gets this values on reset.
 
 ### XOR gates
-xor1, xor2, xor3 
+xor1, xor2, xor3 /or/ xor_values(1), xor_values(2), xor_values(3)
 for example: on xor1 : 
 if f0 and f1 both are 1, xor1 is (r1 XOR r0)
 if f0 = 1, f1 = 0, xor1 is r0
