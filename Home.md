@@ -1,7 +1,7 @@
 here, we have following signals:
 
 Registers:
-r0, r1, r2, r3 
+r0, r1, r2, r3 <\n>
 those signals are simple memory registers - D type Flip Flops, they save the value on rising edge of clock. 
 
 Feedback:
